@@ -1,0 +1,69 @@
+.hero{
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)), url('../../assets/hero.jpg');
+    background-position: center;
+    background-size: cover;
+    /* display: flex;
+    align-items: left; */
+    position: relative;
+    color: #fff;
+   
+    
+}
+.hero-text{
+    text-align: left;
+    max-width: 700px;
+    position: absolute;
+    top: 200px;
+    padding: 10px 0;
+
+
+}
+.hero-text h2{
+    margin-bottom: 20px;
+    font-size: 40px;
+    font-weight: 800;
+
+
+
+}
+.hero-text p{
+    margin-bottom: 20px;
+    text-align: justify;
+    font-size: 22px;
+    line-height: 1.;
+}
+.hero ul li{
+    list-style: none;
+    display: flex;
+    margin-bottom: 10px;
+    align-items: center;
+}
+.hero ul li img{
+    width: 25px;
+    margin-right: 10px;
+    background-color: #fff;
+    border-radius: 50%;
+    padding: 3px;
+}
+@media (max-width:850px) {
+    .hero-text h2{
+        font-size: 30px;
+
+    }
+    
+}
+@media (max-width:650px) {
+    .hero-text h2{
+        font-size: 20px;
+        max-width: 400px;
+        margin: auto;
+
+    }
+    .hero-text p{
+        font-size: 14px;
+        margin: 15px auto 30px;
+    }
+    
+}
